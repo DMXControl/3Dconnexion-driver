@@ -185,7 +185,7 @@ namespace _3Dconnexion
         [StructLayout(LayoutKind.Sequential)]
         public struct SiOpenData
         {
-            public int hWnd;
+            public IntPtr hWnd;
             public IntPtr transCtl;
             public int processID;
             [MarshalAs(UnmanagedType.ByValTStr, SizeConst = MAX_PATH)]
